@@ -10,7 +10,7 @@ TicketHub is a helpdesk web application built with **HTML5, CSS3 and vanilla Jav
 | **Company** | Data Alcott Systems |
 | **Internship** | Free Web Development Internship Online |
 | **Task link** | https://www.freeinternships.in/blog/ |
-| **Live website** | _add your GitHub Pages link here_ |
+| **Live website** | https://mahashreeramesh-netizen.github.io/Support-Ticket-System-Helpdesk-/ |
 | **Demo video (YouTube)** | _add your YouTube link here_ |
 | **Database** | Not required (JavaScript + localStorage) |
 
